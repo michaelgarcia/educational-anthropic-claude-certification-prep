@@ -4,7 +4,7 @@
 
 An interactive 42-question prep exam for the **Claude Certified Architect – Foundations** certification, built using [Claude Code](https://claude.ai/code)'s spec-driven development workflow and Claude Sonnet 4.6.
 
-![Prep Exam Preview](educational-prep-exam-anthropic-claude-architect-foundations-screenshot.png)
+![Prep Exam Preview](screenshot.png)
 
 ## Usage
 
