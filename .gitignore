@@ -1,0 +1,9 @@
+# Claude Code local configuration
+.claude/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
